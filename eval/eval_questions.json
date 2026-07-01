@@ -1,0 +1,10 @@
+[
+  {
+    "question": "What is this document mainly about?",
+    "expected_keywords": []
+  },
+  {
+    "question": "Replace this with a real question about your ingested documents",
+    "expected_keywords": ["replace", "with", "words", "you", "expect", "in", "the", "answer"]
+  }
+]
